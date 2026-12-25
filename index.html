@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Notes - Mistral Nano</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Mes Notes</h1>
+            <p class="subtitle">Application de prise de notes simplifiée</p>
+        </header>
+
+        <div class="note-form">
+            <input
+                type="text"
+                id="noteTitle"
+                placeholder="Titre de la note..."
+                maxlength="100"
+            >
+            <textarea
+                id="noteContent"
+                placeholder="Écrivez votre note ici..."
+                rows="5"
+                maxlength="1000"
+            ></textarea>
+            <button id="addNoteBtn" class="btn btn-primary">Ajouter la note</button>
+        </div>
+
+        <div class="notes-container">
+            <h2>Vos notes</h2>
+            <div id="notesList" class="notes-list">
+                <!-- Les notes seront injectées ici -->
+            </div>
+            <div id="emptyState" class="empty-state">
+                <p>Aucune note pour le moment. Créez votre première note ! ✨</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
